@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SharedFlowBundle revision="1" name="shared-logging">
+  <DisplayName>shared-logging</DisplayName>
+  <Description>Minimal example shared flow bundle for terraform-google-apigee-sharedflow.</Description>
+</SharedFlowBundle>
